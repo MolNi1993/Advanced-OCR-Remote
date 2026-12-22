@@ -1,0 +1,12 @@
+build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.apk
+*.jks
+*.keystore
+# Signaturschlüssel und die eigene zweite Ausgabe bleiben lokal
+signing/
+private-flavor.properties
+app/src/privat/
